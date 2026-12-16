@@ -40,6 +40,3 @@ Public-sector hiring and promotion rely on certifications, but gaps in tracking 
 | `data/Civil_Service_List_Sample.csv` | 1,000-row preview of the dataset, without candidate names |
 | `presentation/NYC_Certification_Analysis_Slides.pptx` | Final presentation slides |
 
-## Team
-
-Group 1: Jaswanthi Adla, Navya Sanniboina, Aryan Vijay Makavana, Yuvraj Hulsure.
